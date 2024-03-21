@@ -12,7 +12,7 @@ A dialog box will open where you can write the name and choose the color of the 
 You can edit any tier by `right-clicking` on the tier box, a menu will popup with some options:
 ![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/5301db00-4cd8-4a0d-b33a-7bf1adf15995)
 
-- **Delete Category**: Delete the whole tier and the images are sent back to the content frame
+- **Delete Category**: Delete the whole tier and sent the images back to the content frame
 - **Clear List**: Clears all the placed images and sent them back to the content frame
 - **Move Up**: Move this tier in top of the previous tier
 - **Mover Down**: Move the tier below the next tier
