@@ -32,7 +32,7 @@ Then you can arrange them in the tiers.
 
 Pro Tip: You can even drag and drop images in the application directly.
 
-## Arranging
+## Arranging Content
 To arrange any imported image, just click on the image and drag it to the tier you want it to be. As shown here:
 
 ![Recording](https://github.com/Akascape/Easy-Tier-List/assets/89206401/2a31411d-7237-4e00-b50b-c1e28dc805fc)
