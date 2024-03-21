@@ -9,6 +9,15 @@ A dialog box will open where you can write the name and choose the color of the 
 
 ![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/acd31752-8040-4d99-b0e5-65a431082d78)
 
+You can edit any tier by `right-clicking` on the tier box, a menu will popup with some options:
+![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/5301db00-4cd8-4a0d-b33a-7bf1adf15995)
+
+- **Delete Category**: Delete the whole tier and the images are sent back to the content frame
+- **Clear List**: Clears all the placed images and sent them back to the content frame
+- **Move Up**: Move this tier in top of the previous tier
+- **Mover Down**: Move the tier below the next tier
+- **Configure**: Open the dialog box again to change the name or color of the tier
+
 ## Adding Content
 Content are simply images which you can arrange in the tier list, you have to click the `Add Content` button from the menu bar to open the content dialog box.
 
