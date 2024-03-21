@@ -44,3 +44,5 @@ There are 3 types of saving the tier-list:
 To open a saved tier-list, you just have to click the open button from the `menubar>file>open` and select the correct JSON file, it will import all the data as a new tier-list.
 
 ![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/06033d60-e9ea-4bcc-bdb0-72534ab98752)
+
+## That's All
