@@ -33,7 +33,7 @@ Then you can arrange them in the tiers.
 Pro Tip: You can even drag and drop images in the application directly.
 
 ## Arranging
-To arrange any import image, just click on the image and drag it to the tier you want it to be. As shown in this image:
+To arrange any imported image, just click on the image and drag it to the tier you want it to be. As shown here:
 
 ![Recording](https://github.com/Akascape/Easy-Tier-List/assets/89206401/2a31411d-7237-4e00-b50b-c1e28dc805fc)
 
@@ -43,10 +43,10 @@ To delete a content from the tier-list, click on the image and press the `<DELET
 
 ## Saving 
 To save a tier-list, click the `menubar>file>save` option.
-There are 3 types of saving the tier-list:
+There are 3 ways to save the tier-list:
 - **JSON**: Simply makes a json file where it stores the image paths and links, this allows you to reuse the template.
-- **JSON+IMAGES**: Makes a json file where it stores the relative path of local images, and also copies the images in a asset folder. This is suitable if you want to share the tier-list with others.
-- **SCREENSHOT**: This will simply export the full tier list as a .PNG image file.
+- **JSON+IMAGES**: Makes a json file where it stores the relative path of local images, and also copies the images in an asset folder. This is suitable if you want to share the tier-list with others.
+- **SCREENSHOT**: This will simply export the full tier-list as a .PNG image file.
 
 ## Opening
 
