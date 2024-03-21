@@ -8,3 +8,5 @@ You can also import an image from the web by pasting the link/data of the image,
 
 After selecting the content, you can simply click on the import button to import the images in the content frame.
 Then you can arrange them in the tiers.
+
+Pro Tip: You can even drag and drop images in the application directly.
