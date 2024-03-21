@@ -1,3 +1,49 @@
 Welcome to the Easy-Tier-List wiki!
 
 As the app name suggests, this app is super easy to use. 
+
+## Adding a Tier
+To add a category or tier, simply click the `Add Category` button from the menu bar.
+
+A dialog box will open where you can write the name and choose the color of the new tier.
+
+![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/acd31752-8040-4d99-b0e5-65a431082d78)
+
+## Adding Content
+Content are simply images which you can arrange in the tier list, you have to click the `Add Content` button from the menu bar to open the content dialog box.
+
+You can add local image files by clicking the `add images` button and selecting the images from the file dialog.
+
+You can also import an image from the web by pasting the link/data of the image, this is a huge advantage of easy-tier-list which saves your time.
+ 
+![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/69c02a12-87cd-4849-b8da-aa45d1552079)
+
+After selecting the content, you can simply click on the import button to import the images in the content frame.
+Then you can arrange them in the tiers.
+
+Pro Tip: You can even drag and drop images in the application directly.
+
+## Arranging
+To arrange any import image, just click on the image and drag it to the tier you want it to be. As shown in this image:
+
+![Recording](https://github.com/Akascape/Easy-Tier-List/assets/89206401/2a31411d-7237-4e00-b50b-c1e28dc805fc)
+You can rearrange everything again after placing it, just place wherever you want...
+
+To delete a content from the tier-list, click on the image and press the `<DELETE>` key on your keyboard.
+
+## Saving 
+To save a tier-list, click the `menubar>file>save` option.
+There are 3 types of saving the tier-list:
+- JSON
+Simply makes a json file where it stores the image paths and links, this allows you to reuse the template.
+- JSON+IMAGES
+Makes a json file where it stores the relative path of local images, and also copies the images in a asset folder. This is suitable if you want to share the tier-list with others.
+
+- SCREENSHOT
+This will simply export the full tier list image as a .PNG file.
+
+## Opening
+
+To open a saved tier-list, you just have to click the open button from the `menubar>file>open` and select the correct JSON file, it will import all the data as a new tier-list.
+
+![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/06033d60-e9ea-4bcc-bdb0-72534ab98752)
