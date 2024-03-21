@@ -37,7 +37,7 @@ To save a tier-list, click the `menubar>file>save` option.
 There are 3 types of saving the tier-list:
 - **JSON**: Simply makes a json file where it stores the image paths and links, this allows you to reuse the template.
 - **JSON+IMAGES**: Makes a json file where it stores the relative path of local images, and also copies the images in a asset folder. This is suitable if you want to share the tier-list with others.
-- **SCREENSHOT**: This will simply export the full tier list image as a .PNG file.
+- **SCREENSHOT**: This will simply export the full tier list as a .PNG image file.
 
 ## Opening
 
