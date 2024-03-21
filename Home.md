@@ -1,6 +1,6 @@
 _Welcome to the Easy-Tier-List wiki!_
 
-**As the app name suggests, this app is super easy to use.Here you can find how these useful features work:**
+**As the app name suggests, this app is super easy to use. Here you can find how these useful features work:**
 
 ## Adding a Tier
 To add a category or tier, simply click the `Add Category` button from the menu bar.
