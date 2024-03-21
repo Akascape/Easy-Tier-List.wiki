@@ -27,6 +27,7 @@ Pro Tip: You can even drag and drop images in the application directly.
 To arrange any import image, just click on the image and drag it to the tier you want it to be. As shown in this image:
 
 ![Recording](https://github.com/Akascape/Easy-Tier-List/assets/89206401/2a31411d-7237-4e00-b50b-c1e28dc805fc)
+
 You can rearrange everything again after placing it, just place wherever you want...
 
 To delete a content from the tier-list, click on the image and press the `<DELETE>` key on your keyboard.
