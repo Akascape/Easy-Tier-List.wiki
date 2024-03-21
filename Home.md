@@ -1,0 +1,3 @@
+Welcome to the Easy-Tier-List wiki!
+
+WORKING ON DOCS...
