@@ -67,4 +67,14 @@ To open a saved tier-list, you just have to click the open button from the `menu
 
 ![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/06033d60-e9ea-4bcc-bdb0-72534ab98752)
 
+## Shortcuts
+- `Control+S`: Save as file
+- `Control+O`: Open a file
+- `N`: Make new category
+- `F`: Open font dialog
+- `T`: Open theme dialog
+- `Spacebar`: Open content editor
+- `F11`: toggle Fullscreen mode
+- `Esc`: Turn off full mode
+
 ## That's All
