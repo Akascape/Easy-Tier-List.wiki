@@ -41,6 +41,19 @@ You can rearrange everything again after placing it, just place wherever you wan
 
 To delete a content from the tier-list, click on the image and press the `<DELETE>` key on your keyboard.
 
+## Settings
+Some basic functionalies like font and theme colors are available in the settings tab, we have these options:
+- **Adjust Font**: Opens a dialog box where you can choose font family, size, weight and some more properties of the text.
+    
+![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/571633f2-e4cf-4c89-9097-2424ea20b1d7)
+
+- **Adjust Theme**: Opens a dialog box where you can change the background, foreground or the overall text color of the tierliest.
+
+![image](https://github.com/Akascape/Easy-Tier-List/assets/89206401/1da2bbac-4f53-471e-ba85-f75663dab293)
+
+- **Toggle Fullscreen**: enable/disable fullscreen mode
+- **About**: Get information about the app like version name.
+
 ## Saving 
 To save a tier-list, click the `menubar>file>save` option.
 There are 3 ways to save the tier-list:
